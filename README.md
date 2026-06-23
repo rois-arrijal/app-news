@@ -15,6 +15,15 @@ Aplikasi berita harian berbasis **React Native** yang menampilkan berita terkini
 
 ---
 
+---
+
+## Nama Kelompok
+
+1.    Muh. Rois Arrijal   : Frontend & Axios Specialist
+2.    Jonathan Adi N.     : Backend, State & Firebase Specialist 
+
+---
+
 ## 🗂️ Struktur Proyek
 
 ```
